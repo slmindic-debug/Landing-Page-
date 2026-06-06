@@ -1,0 +1,187 @@
+Create beginner-friendly HTML and CSS for a charity: water landing page aimed at college students. The page should include a hero section, a short story section about the global water crisis, an impact section, and a strong call-to-action button. Use a hopeful, clean design with yellow, navy, white, and light blue colors. Make the page responsive for phones and laptops. Keep the code simple and easy to edit.
+Basic page structure
+Use this for index.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>charity: water Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <nav>
+      <h2>charity: water</h2>
+      <a href="#donate" class="nav-btn">Donate</a>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Clean Water Changes Everything</h1>
+      <p>Help bring safe drinking water to communities around the world — one student, one donation, one life at a time.</p>
+      <a href="#donate" class="cta-btn">Make an Impact</a>
+    </div>
+  </header>
+
+  <section class="story">
+    <h2>The Global Water Crisis</h2>
+    <p>Millions of people still live without access to clean and safe drinking water. For college students, even a small action can help create real change for families and communities.</p>
+  </section>
+
+  <section class="impact">
+    <h2>Your Support Matters</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>$10</h3>
+        <p>Can help provide clean water access.</p>
+      </div>
+      <div class="card">
+        <h3>100%</h3>
+        <p>Of public donations fund clean water projects.</p>
+      </div>
+      <div class="card">
+        <h3>Change</h3>
+        <p>Starts with students choosing to get involved.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="donate" id="donate">
+    <h2>Be Part of the Solution</h2>
+    <p>Your donation can help bring clean water to people who need it most.</p>
+    <a href="#" class="cta-btn">Donate Now</a>
+  </section>
+
+</body>
+</html>
+Use this for style.css:
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1f2a44;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(rgba(31, 42, 68, 0.6), rgba(31, 42, 68, 0.6)), url("img/water.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 25px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-btn,
+.cta-btn {
+  background-color: #ffc907;
+  color: #1f2a44;
+  padding: 12px 22px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.nav-btn:hover,
+.cta-btn:hover {
+  transform: scale(1.05);
+  background-color: #ffd84d;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin-top: 150px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+section {
+  padding: 70px 25px;
+  text-align: center;
+}
+
+.story {
+  background-color: #f7f7f7;
+}
+
+.story p,
+.donate p {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.impact {
+  background-color: white;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: #e8f6ff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #ffc907;
+  font-size: 32px;
+}
+
+.donate {
+  background-color: #1f2a44;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+GitHub steps
+In Codespaces terminal:
+git status
+git add .
+git commit -m "Build charity water landing page"
+git push
+
